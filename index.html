@@ -1,0 +1,148 @@
+<!-- Yasir Arafat Noman -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f4">
+  <title>A Little Something for Nabila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="music-control" id="musicControl" aria-label="Toggle music">
+    <span class="music-bars"><i></i><i></i><i></i><i></i></span>
+    <span id="musicLabel">Music off</span>
+  </div>
+  <audio id="birthdayMusic" src="music.mp3" loop preload="auto"></audio>
+  <main class="experience">
+    <section class="page active" id="page-password">
+      <div class="tiny-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+      <div class="lock-orbit"><span>♡</span></div>
+      <p class="eyebrow">A little surprise awaits</p>
+      <h1 class="hero-title">Just for <em>you</em></h1>
+      <p class="intro-copy">Enter the password: you just turned [age]</p>
+      <form id="passwordForm" class="password-form">
+        <label class="sr-only" for="passwordInput">Password</label>
+        <input id="passwordInput" type="password" inputmode="numeric" maxlength="2" placeholder="Enter the secret code" autocomplete="off">
+        <button class="primary-button" type="submit">Unlock the surprise <span>♡</span></button>
+        <p class="hint">Hint: Forever sweet sixteen.</p>
+        <p class="error-message" id="passwordError" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="page" id="page-intro">
+      <div class="intro-sparkle">✧</div>
+      <p class="eyebrow">Made with love</p>
+      <h1 class="hero-title">I have made<br><em>something for you.</em></h1>
+      <p class="intro-copy">A little corner of the internet, filled with thoughts, wishes, and smiles — all for you, Nabila.</p>
+      <button class="primary-button next-button" data-next="birthday">Open your surprise <span>→</span></button>
+      <div class="floating-heart heart-a">♡</div><div class="floating-heart heart-b">♥</div>
+    </section>
+
+    <section class="page" id="page-birthday">
+      <div class="petal-field" aria-hidden="true"></div>
+      <p class="eyebrow">Today is all about you</p>
+      <h1 class="hero-title birthday-heading">Another Year<br><em>Begins...</em></h1>
+      <p class="birthday-copy">May this new chapter bring you softer mornings, brighter days, beautiful memories, and a thousand little reasons to smile.</p>
+      <div class="flower-message">So many flowers<br><em>for the flower.</em></div>
+      <div class="flower-row" aria-hidden="true"><span>🌷</span><span>🌸</span><span>🌹</span><span>🌼</span><span>🌷</span></div>
+      <button class="primary-button next-button" data-next="balloons">There's more for you <span>♡</span></button>
+    </section>
+
+    <section class="page" id="page-balloons">
+      <p class="eyebrow">Four little reminders</p>
+      <h1 class="section-title">Do you know what makes you <em>you?</em></h1>
+      <p class="instruction">Tap the balloons to see what I think of you.</p>
+      <div class="balloon-stage">
+        <button class="balloon balloon-one" data-balloon="personality"><span>Your<br>Personality</span></button>
+        <button class="balloon balloon-two" data-balloon="smile"><span>Your<br>Smile</span></button>
+        <button class="balloon balloon-three" data-balloon="eyes"><span>Your<br>Eyes</span></button>
+        <button class="balloon balloon-four" data-balloon="kindness"><span>Your<br>Kindness</span></button>
+      </div>
+      <div class="compliment-card" id="complimentCard" aria-live="polite">
+        <span class="compliment-heart">♡</span>
+        <p id="complimentText">Every balloon holds a little thought about you.</p>
+      </div>
+      <button class="primary-button next-button" data-next="cake">One more little surprise <span>→</span></button>
+    </section>
+
+    <section class="page" id="page-cake">
+      <p class="eyebrow">A wish is waiting</p>
+      <h1 class="section-title">Make a <em>wish, Nabila.</em></h1>
+      <p class="instruction">Tap each candle to blow it out, one by one.</p>
+      <div class="cake-scene">
+        <div class="candles">
+          <button class="candle" aria-label="Blow out candle one"><span class="flame"></span><span class="wick"></span></button>
+          <button class="candle" aria-label="Blow out candle two"><span class="flame"></span><span class="wick"></span></button>
+          <button class="candle" aria-label="Blow out candle three"><span class="flame"></span><span class="wick"></span></button>
+        </div>
+        <div class="cake-top"></div><div class="cake-body"><span class="icing-drip"></span><span class="cake-heart">♡</span></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="candle-status" id="candleStatus">Three little wishes. Tap the flames!</p>
+      <div class="cake-reveal" id="cakeReveal">
+        <h2>May every wish find its way to you. ♡</h2>
+        <p>Keep shining, Nabila.</p>
+      </div>
+      <button class="primary-button next-button" data-next="gallery" id="cakeNext" disabled>See your memories <span>→</span></button>
+    </section>
+
+    <section class="page" id="page-gallery">
+      <p class="eyebrow">Little moments, lovely memories</p>
+      <h1 class="section-title">A gallery of <em>you.</em></h1>
+      <p class="instruction">Six little frames for someone who makes life brighter.</p>
+      <div class="photo-grid">
+        <button class="photo-card photo-a" data-photo="1.jpg"><img src="1.jpg" alt="Nabila memory one"><span>Traditional you🌻</span></button>
+        <button class="photo-card photo-b" data-photo="2.jpg"><img src="2.jpg" alt="Nabila memory two"><span>Chand🌙</span></button>
+        <button class="photo-card photo-c" data-photo="3.jpg"><img src="3.jpg" alt="Nabila memory three"><span>That looks turned the heartbeat faster🫀</span></button>
+        <button class="photo-card photo-d" data-photo="4.jpg"><img src="4.jpg" alt="Nabila memory four"><span>When you make the flowers special 🌸</span></button>
+        <button class="photo-card photo-e" data-photo="5.jpg"><img src="5.jpg" alt="Nabila memory five"><span>There’s a quiet warmth in those eyes that always draws me in.👀</span></button>
+        <button class="photo-card photo-f" data-photo="6.jpg"><img src="6.jpg" alt="Nabila memory six"><span>A quite masterpiece _ today, tomorrow, and every day after.</span></button>
+      </div>
+      <button class="primary-button next-button" data-next="letter">One last thing... <span>♡</span></button>
+    </section>
+
+    <section class="page" id="page-letter">
+      <p class="eyebrow">A few words from the heart</p>
+      <h1 class="section-title">A letter for <em>Nabila.</em></h1>
+      <p class="instruction">Tap the envelope to open your letter.</p>
+      <button class="envelope-wrap" id="envelopeButton" aria-label="Open the letter">
+        <span class="envelope-back"></span><span class="letter-paper"><span class="letter-mini">A little note for you</span></span>
+        <span class="envelope-front"></span><span class="envelope-flap"></span><span class="envelope-seal">♡</span>
+      </button>
+      <p class="envelope-hint" id="envelopeHint">Tap to open the envelope</p>
+      <article class="letter-content" id="letterContent">
+        <p class="letter-dear">Dear Nabila,</p>
+        <p>I don't think a birthday message could ever fully explain how lovely you are. It's in your smile, your little habits, your kind heart, and all the small things that make you wonderfully you.</p>
+        <p>I hope this year is gentle with you. I hope it brings you unexpected happiness, dreams that come true, peaceful days, and memories you'll want to keep forever.</p>
+        <p>Never forget that you deserve all the beautiful things life has to offer. Keep being your bright, sweet, and amazing self. The world is a little more beautiful with you in it.</p>
+        <p>Happy Birthday, Nabila. May your smile always find a reason to stay. ♡</p>
+        <p class="letter-signoff">With love,<br><strong>Always yours</strong> ♡</p>
+      </article>
+      <button class="primary-button next-button letter-next" data-next="final">Let's celebrate <span>✧</span></button>
+    </section>
+
+    <section class="page" id="page-final">
+      <div class="final-sparkles">✦ ✧ ✦</div>
+      <p class="eyebrow">And now, the biggest wish</p>
+      <h1 class="final-title">Happy Birthday,<br><em>Nabila!</em></h1>
+      <p class="final-copy">May your days be full of love, laughter, little adventures, and everything that makes your heart happy.</p>
+      <button class="primary-button" id="celebrateButton">Celebrate with me <span>♡</span></button>
+      <div class="final-signature">Made with love by Sohan</div>
+    </section>
+  </main>
+
+  <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Memory preview">
+  </div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
